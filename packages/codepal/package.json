@@ -23,8 +23,8 @@
   "dependencies": {
     "dotenv": "^16.0.3",
     "gpt3-tokenizer": "^1.1.4",
-    "inquirer": "^8.2.5",
-    "openai": "^3.1.0",
+    "inquirer": "^8.2.7",
+    "openai": "^6.36.0",
     "split2": "^4.1.0",
     "stream-splicer": "^2.0.1",
     "through2": "^4.0.2",
